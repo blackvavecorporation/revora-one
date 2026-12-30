@@ -1,0 +1,24 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "outDir": ".test-build",
+    "rootDir": ".",
+    "incremental": false,
+    "types": ["node"],
+    "jsx": "react-jsx",
+    "plugins": [],
+    "paths": {}
+  },
+  "include": [
+    "tests/**/*.ts",
+    "src/lib/validation.ts",
+    "src/lib/enquiry-service.ts",
+    "src/lib/legal.ts",
+    "src/lib/vehicle-filters.ts",
+    "src/config/**/*.ts",
+    "src/data/**/*.ts"
+  ]
+}
